@@ -71,7 +71,7 @@ _Sign up_ [UserSignUpFlow.png.pdf](https://github.com/proj-team-111/col_films/fi
 * user inputs OTP, and otp is validated, and if OK, user is prompted to create and confirm a password (must be 8 characters long, contain Upper case, lower case, alphanumerics and other characters like -@$*)
 * if confirmed successfully, user us taken to dashboard
 
-_Video upload _
+_Video upload_
 * User signs into Account
 * Clicks on “Upload video” button (information on the size and length of video is clearly stated)
 * User selects video from System folder and User inputs caption/title
