@@ -36,7 +36,7 @@
 * Allow user save data and come back to download(adopt a MyList where videos can be added to and removed from)
  
 **[Pages and screens:](https://www.figma.com/file/IIWHRDB1XHrBQQnPiCI7jP/Proj-col_film-OneCube-team-library?node-id=412%3A2)**
-* Sign up page [UserSignUpFlow.png.pdf](https://github.com/proj-team-111/col_films/files/9225920/UserSignUpFlow.png.pdf)
+* Sign up page 
 * Sign in page
 * Dashboard (featured videos, library, Mylist)
 * * featured videos: list of suggested videos
@@ -62,7 +62,7 @@ _Forgot password_
 * User clicks on the reset link and is taken to a "create new password" page where he is presented with 2 entries: New Password and confirm Password
 * After a new password is created, and confirmed, the user is taken to his dashboard.
 
-_Sign up_
+_Sign up_ [UserSignUpFlow.png.pdf](https://github.com/proj-team-111/col_films/files/9225920/UserSignUpFlow.png.pdf)
 * User is required to sign up with College registration number. 
 * User inputs a college registration number, to be validated against a database or external data source 
 * If invalid, system shows an error message that says "Invalid registration number"
