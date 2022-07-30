@@ -14,6 +14,8 @@
 * +favorites
 * +watch later
 * Report
+ 
+**Databases** [data.png.pdf](https://github.com/proj-team-111/col_films/files/9225921/data.png.pdf)
 
 **Paginated Search:** visitors would be able to search from a search entry point. Keywords are checked against title, description and uploader as is in the database. Maximum search items returned should be 10. If more than 10 results are available, pagination should be visible to navigate results. 
 
@@ -34,7 +36,7 @@
 * Allow user save data and come back to download(adopt a MyList where videos can be added to and removed from)
  
 **[Pages and screens:](https://www.figma.com/file/IIWHRDB1XHrBQQnPiCI7jP/Proj-col_film-OneCube-team-library?node-id=412%3A2)**
-* Sign up page
+* Sign up page [UserSignUpFlow.png.pdf](https://github.com/proj-team-111/col_films/files/9225920/UserSignUpFlow.png.pdf)
 * Sign in page
 * Dashboard (featured videos, library, Mylist)
 * * featured videos: list of suggested videos
@@ -48,9 +50,6 @@
 * Upload page
 
 ***
- 
-**Databases** 
-
 
 **Flows (user journeys)**
 
