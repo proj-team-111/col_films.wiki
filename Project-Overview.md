@@ -1,7 +1,7 @@
-**Project:** A platform that operates like a movie streaming platform but for short movies (15mins) created by college students
-**Project By:** [Team-111](https://docs.google.com/spreadsheets/d/1QBTvS2vKbzZU0AyhrLgLW9NfbqMg5EFP8fPl5VaTxVE/edit?usp=sharing)
-**Technology:** Python (Django)
-**[Draft](https://docs.google.com/document/d/1bIj7lyvIC85FN9PqOWEQj1Af_gU9reFmk1zac11pens/edit?usp=sharing)**
+* **Project:** A platform that operates like a movie streaming platform but for short movies (15mins) created by college students
+* **Project By:** [Team-111](https://docs.google.com/spreadsheets/d/1QBTvS2vKbzZU0AyhrLgLW9NfbqMg5EFP8fPl5VaTxVE/edit?usp=sharing)
+* **Technology:** Python (Django)
+* **[Draft](https://docs.google.com/document/d/1bIj7lyvIC85FN9PqOWEQj1Af_gU9reFmk1zac11pens/edit?usp=sharing)**
 ***
 
 **Movie properties:**
