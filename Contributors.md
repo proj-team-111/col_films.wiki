@@ -52,6 +52,7 @@
 **Product Design**
 
 * [Task 1](https://github.com/proj-team-111/col_films/issues/15)
+* [Task 2](https://github.com/proj-team-111/col_films/issues/12)
 * [Work Area](https://www.figma.com/file/dfZnMdglQ8nIKEaA8EukkG/Team-111_Proj-col_film_OneCube-Submission?node-id=1449%3A3431)
 
 
