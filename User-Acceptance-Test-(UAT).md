@@ -1,6 +1,7 @@
 **Test: Sign in**
 1. Enter invalid credentials 
 > Expected: the portal should notify user with an appropriate prompt
+
 > Result:
 
 2. Enter valid credentials
