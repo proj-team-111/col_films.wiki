@@ -52,8 +52,6 @@
 * [Task 4](https://github.com/proj-team-111/col_films/issues/39)
 * [Task 5](https://github.com/proj-team-111/col_films/issues/40)
  
-> ### Ndu Chisom 
-
 > ### Odunayo Omisakin 
 
 **Product Design**
