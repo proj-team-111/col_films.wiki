@@ -48,7 +48,10 @@
 
 * [Task 1](https://github.com/proj-team-111/col_films/issues/17)
 * [Task 2](https://github.com/zuri-training/Col_Films_Team_111/issues/26)
-
+* [Task 3](https://github.com/proj-team-111/col_films/issues/38)
+* [Task 4](https://github.com/proj-team-111/col_films/issues/39)
+* [Task 5](https://github.com/proj-team-111/col_films/issues/40)
+ 
 > ### Ndu Chisom 
 
 > ### Odunayo Omisakin 
