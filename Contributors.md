@@ -113,6 +113,7 @@
 
 * [Task 1](https://github.com/proj-team-111/col_films/issues/7)
 * [Task 2](https://github.com/proj-team-111/col_films/issues/32)
+* [Task 3](https://github.com/proj-team-111/col_films/issues/41)
 
 **Presentation**
 * [Task 1](https://drive.google.com/file/d/173JKpPjeKU_cWD7dxtis14xX9LOUjsno/view?usp=sharing)
