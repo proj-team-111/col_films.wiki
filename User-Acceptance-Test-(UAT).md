@@ -5,7 +5,7 @@
 
 2. Enter valid credentials
 > Expected: the portal should redirect to user dashboard 
-Result:
+> Result:
 
 **Test: Signup**
 1. Enter invalid registration #
@@ -14,31 +14,32 @@ Result:
 
 2. Enter valid registration #
 > Expected: the portal should send an otp to user's email and provide entry points for otp
-Result:
+> Result:
 
 3. Enter invalid otp
-Expected: the portal should notify user with an appropriate prompt
+> Expected: the portal should notify user with an appropriate prompt
 > Result:
 
 4. Enter valid otp
 > Expected: the portal should provide entry points for password and username
-Result:
+> Result:
 
 5. Duplicate sign up
 > Expected: the portal should notify user with an appropriate prompt 
+> Result:
 
 **Test: video upload**
 1. Upload a non video format
 > Expected: the portal should notify user with an appropriate prompt 
-Result:
+> Result:
 
 2. Upload video with length > 15mins
 > Expected: the portal should notify user with an appropriate prompt 
-Result:
+> Result:
 
 3. Upload a video with length withing 15mins
 > Expected: success message with video listed in the user's video library
-Result:
+> Result:
 
 **Test: video interactions**
 1. Add to favorites 
