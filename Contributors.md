@@ -1,19 +1,147 @@
-Daniella Madu
-Destiny Gerald
-Habiba Inuwa 
-Ifeanyi Favour
-Ike Gabriel 
-Ndu  Chisom 
-Odunayo Omisakin 
-Olasubomi Bakare 
-Solomon Achugwoh
-Treasure Ajefu
-Victor Chinedu
-Osiki Victor
-Amarachi Ndukwe
-Achi Gyuse 
-Endurance Eghwubare
-Gueke Favour
-Olaoluwa Oke
-Akinosho Damilola
-Ndu Chisom Geraldine
+> ### Daniella Madu
+
+**Documentation**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/9)
+
+> ### Destiny Gerald
+
+**Product Design**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/13)
+
+* [Task 2](https://github.com/proj-team-111/col_films/issues/11)
+
+* [Work Area](https://www.figma.com/file/dfZnMdglQ8nIKEaA8EukkG/Team-111_Proj-col_film_OneCube-Submission?node-id=1449%3A3431)
+
+> ### Habiba Inuwa 
+
+**Product Design**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/15)
+
+* [Task 2](https://github.com/proj-team-111/col_films/issues/12)
+
+> ### Ifeanyi Favour
+**Implementation**
+
+**FE**
+
+* [Task 1](https://github.com/zuri-training/Col_Films_Team_111/issues/25)
+* [Task 2](https://github.com/zuri-training/Col_Films_Team_111/issues/23)
+* [Task 3](https://github.com/proj-team-111/col_films/issues/26)
+* [Task 4](https://github.com/proj-team-111/col_films/issues/4)
+
+> ### Ike Gabriel 
+**Implementation**
+
+**BE**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/17)
+
+> ### Ndu Chisom 
+
+> ### Odunayo Omisakin 
+
+**Product Design**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/15)
+
+> ### Olasubomi Bakare 
+
+**Implementation**
+
+**BE**
+
+* [Task 1](https://github.com/zuri-training/Col_Films_Team_111/issues/19)
+* [Task 2](https://github.com/proj-team-111/col_films/issues/19)
+
+
+> ### Solomon Achugwoh
+
+**Product Design**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/11)
+
+>###  Treasure Ajefu
+
+**Implementation**
+
+**FE**
+
+* [Task 1](https://github.com/zuri-training/Col_Films_Team_111/issues/21)
+* [Task 2](https://github.com/zuri-training/Col_Films_Team_111/issues/16)
+
+> ### Victor Chinedu
+
+**Product Design**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/16)
+* [Task 2](https://github.com/proj-team-111/col_films/issues/13)
+* [Task 3](https://github.com/proj-team-111/col_films/issues/11)
+* [Work Area](https://www.figma.com/file/dfZnMdglQ8nIKEaA8EukkG/Team-111_Proj-col_film_OneCube-Submission?node-id=1449%3A3431)
+
+> ### Osiki Victor
+
+**Implementation**
+
+**BE**
+
+* [3rd-Party API:](https://truesaver.net/api/v1/students.ashx?id=1111) 
+* [Task 1](https://github.com/proj-team-111/col_films/blob/main/students.ashx)
+
+**Documentation**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/7)
+* [Task 2](https://github.com/proj-team-111/col_films/issues/32)
+
+> ### Amarachi Ndukwe
+
+**Implementation**
+
+**FE**
+
+* [Task 1](https://github.com/zuri-training/Col_Films_Team_111/issues/24)
+* [Task 2](https://github.com/proj-team-111/col_films/issues/5)
+* [Task 3](https://github.com/proj-team-111/col_films/issues/1)
+
+> ### Achi Gyuse 
+
+**Implentation**
+
+**FE**
+
+* [Task 1](https://github.com/zuri-training/Col_Films_Team_111/issues/22)
+* [Task 2](https://github.com/zuri-training/Col_Films_Team_111/issues/17)
+
+> ### Endurance Eghwubare
+
+**Product Design**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/14)
+* [Task 2](https://github.com/proj-team-111/col_films/issues/11)
+
+**Documentation**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/10)
+* [Task 2](https://github.com/proj-team-111/col_films/issues/6)
+
+> ### Gueke Favour
+
+**Documentaion**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/8)
+
+> ### Olaoluwa Oke
+
+**Product Design**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/15)
+
+> ### Akinosho Damilola
+
+**Product Design**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/15)
+
+> ### Ndu Chisom Geraldine
