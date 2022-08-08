@@ -22,6 +22,9 @@
 
 * [Task 2](https://github.com/proj-team-111/col_films/issues/12)
 
+* [Task 3](https://github.com/proj-team-111/col_films/issues/33)
+* [Task 3](https://github.com/proj-team-111/col_films/issues/34)
+
 > ### Ifeanyi Favour
 **Implementation**
 
