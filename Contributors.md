@@ -43,6 +43,7 @@
 **BE**
 
 * [Task 1](https://github.com/proj-team-111/col_films/issues/17)
+* [Task 2](https://github.com/zuri-training/Col_Films_Team_111/issues/26)
 
 > ### Ndu Chisom 
 
