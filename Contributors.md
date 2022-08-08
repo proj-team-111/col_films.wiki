@@ -143,6 +143,10 @@
 
 * [Task 1](https://github.com/proj-team-111/col_films/issues/8)
 
+**Product Design**
+
+*[Task 1](https://github.com/proj-team-111/col_films/issues/35)
+
 > ### Olaoluwa Oke
 
 **Product Design**
