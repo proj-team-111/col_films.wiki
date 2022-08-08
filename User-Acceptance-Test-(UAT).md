@@ -2,16 +2,16 @@
 1. Enter invalid credentials 
 > Expected: the portal should notify user with an appropriate prompt
 
-> Result:
+> Result: PASS
 
 2. Enter valid credentials
 > Expected: the portal should redirect to user dashboard 
 
-> Result:
+> Result: PASS
 
 **Test: Signup**
 1. Enter invalid registration #
-> Expected:the portal should notify user with an appropriate prompt
+> Expected: the portal should notify user with an appropriate prompt
 
 > Result:
 
@@ -46,7 +46,7 @@
 
 > Result:
 
-3. Upload a video with length withing 15mins
+3. Upload a video with length within 15mins
 > Expected: success message with video listed in the user's video library
 
 > Result:
