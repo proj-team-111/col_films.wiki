@@ -185,7 +185,7 @@
 **Product Design**
 
 * [Task 1](https://github.com/proj-team-111/col_films/issues/11)
-* [Task 1](https://github.com/proj-team-111/col_films/issues/44)
+* [Task 2](https://github.com/proj-team-111/col_films/issues/44)
 
 
 > ### Ezeokafor Callista Amarachi
