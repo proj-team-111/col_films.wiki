@@ -6,7 +6,7 @@
 
 **Documentation**
 
-* [Task 1](https://github.com/proj-team-111/col_films/issues/9)
+* [Task 2](https://github.com/proj-team-111/col_films/issues/9)
 
 > ### Destiny Gerald
 
@@ -112,12 +112,12 @@
 
 **Documentation**
 
-* [Task 1](https://github.com/proj-team-111/col_films/issues/7)
-* [Task 2](https://github.com/proj-team-111/col_films/issues/32)
-* [Task 3](https://github.com/proj-team-111/col_films/issues/41)
+* [Task 2](https://github.com/proj-team-111/col_films/issues/7)
+* [Task 3](https://github.com/proj-team-111/col_films/issues/32)
+* [Task 4](https://github.com/proj-team-111/col_films/issues/41)
 
 **Presentation**
-* [Task 1](https://drive.google.com/file/d/173JKpPjeKU_cWD7dxtis14xX9LOUjsno/view?usp=sharing)
+* [Task 5](https://drive.google.com/file/d/173JKpPjeKU_cWD7dxtis14xX9LOUjsno/view?usp=sharing)
 
 > ### Amarachi Ndukwe
 
@@ -145,12 +145,13 @@
 * [Task 1](https://github.com/proj-team-111/col_films/issues/14)
 * [Task 2](https://github.com/proj-team-111/col_films/issues/11)
 * [Task 3](https://github.com/proj-team-111/col_films/issues/36)
+* [Task 4](https://github.com/proj-team-111/col_films/issues/42)
 * [Work Area](https://www.figma.com/file/dfZnMdglQ8nIKEaA8EukkG/Team-111_Proj-col_film_OneCube-Submission?node-id=1449%3A3431)
 
 **Documentation**
 
-* [Task 1](https://github.com/proj-team-111/col_films/issues/10)
-* [Task 2](https://github.com/proj-team-111/col_films/issues/6)
+* [Task 5](https://github.com/proj-team-111/col_films/issues/10)
+* [Task 6](https://github.com/proj-team-111/col_films/issues/6)
 
 > ### Gueke Favour
 
@@ -160,7 +161,7 @@
 
 **Product Design**
 
-* [Task 1](https://github.com/proj-team-111/col_films/issues/35)
+* [Task 2](https://github.com/proj-team-111/col_films/issues/35)
 
 > ### Olaoluwa Oke
 
