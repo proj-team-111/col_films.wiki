@@ -84,6 +84,7 @@
 **FE**
 
 * [Task 2](https://github.com/zuri-training/Col_Films_Team_111/issues/30)
+* [Task 3](https://github.com/zuri-training/Col_Films_Team_111/issues/34)
 
 >###  Treasure Ajefu
 
@@ -141,6 +142,7 @@
 
 * [Task 1](https://github.com/zuri-training/Col_Films_Team_111/issues/22)
 * [Task 2](https://github.com/zuri-training/Col_Films_Team_111/issues/17)
+* [Task 3](https://github.com/zuri-training/Col_Films_Team_111/issues/33)
 
 > ### Endurance Eghwubare
 
