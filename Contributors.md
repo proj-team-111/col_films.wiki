@@ -181,3 +181,8 @@
 
 
 > ### Ndu Chisom Geraldine
+
+**Product Design**
+
+* [Task 1](https://github.com/proj-team-111/col_films/issues/11)
+* [Task 1](https://github.com/proj-team-111/col_films/issues/44)
