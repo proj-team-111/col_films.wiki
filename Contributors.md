@@ -23,11 +23,10 @@
 **Product Design**
 
 * [Task 1](https://github.com/proj-team-111/col_films/issues/15)
-
 * [Task 2](https://github.com/proj-team-111/col_films/issues/12)
-
 * [Task 3](https://github.com/proj-team-111/col_films/issues/33)
 * [Task 4](https://github.com/proj-team-111/col_films/issues/34)
+* [Task 5](https://github.com/proj-team-111/col_films/issues/46)
 * [Work Area](https://www.figma.com/file/dfZnMdglQ8nIKEaA8EukkG/Team-111_Proj-col_film_OneCube-Submission?node-id=1449%3A3431)
 
 
@@ -152,12 +151,13 @@
 * [Task 2](https://github.com/proj-team-111/col_films/issues/11)
 * [Task 3](https://github.com/proj-team-111/col_films/issues/36)
 * [Task 4](https://github.com/proj-team-111/col_films/issues/42)
+* [Task 5](https://github.com/proj-team-111/col_films/issues/45)
 * [Work Area](https://www.figma.com/file/dfZnMdglQ8nIKEaA8EukkG/Team-111_Proj-col_film_OneCube-Submission?node-id=1449%3A3431)
 
 **Documentation**
 
-* [Task 5](https://github.com/proj-team-111/col_films/issues/10)
-* [Task 6](https://github.com/proj-team-111/col_films/issues/6)
+* [Task 6](https://github.com/proj-team-111/col_films/issues/10)
+* [Task 7](https://github.com/proj-team-111/col_films/issues/6)
 
 > ### Gueke Favour
 
