@@ -53,16 +53,16 @@
 
 **Test: video interactions**
 1. Add to favorites 
-> status:
+> status:PASS
 
 2. Remove from favorites 
-> status:
+> status:PASS
 
 3. Thumbs up a video
-> status:
+> status:PASS
 
 4. Thumbs down a video
-> status:
+> status:PASS
 
 5. Share a video
 > status:
