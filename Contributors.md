@@ -128,9 +128,10 @@
 
 **Presentation**
 * [Task 5](https://drive.google.com/file/d/173JKpPjeKU_cWD7dxtis14xX9LOUjsno/view?usp=sharing)
+* [Task 6](https://github.com/proj-team-111/col_films/issues/48)
 
 **Product Design**
-* [Task 6](https://github.com/proj-team-111/col_films/issues/47)
+* [Task 7](https://github.com/proj-team-111/col_films/issues/47)
 
 
 > ### Amarachi Ndukwe
@@ -168,6 +169,9 @@
 
 * [Task 6](https://github.com/proj-team-111/col_films/issues/10)
 * [Task 7](https://github.com/proj-team-111/col_films/issues/6)
+
+**Presentation**
+* [Task 8](https://github.com/proj-team-111/col_films/issues/48)
 
 > ### Gueke Favour
 
