@@ -27,6 +27,8 @@
 * [Task 3](https://github.com/proj-team-111/col_films/issues/33)
 * [Task 4](https://github.com/proj-team-111/col_films/issues/34)
 * [Task 5](https://github.com/proj-team-111/col_films/issues/46)
+* [Task 6](https://github.com/proj-team-111/col_films/issues/47)
+
 * [Work Area](https://www.figma.com/file/dfZnMdglQ8nIKEaA8EukkG/Team-111_Proj-col_film_OneCube-Submission?node-id=1449%3A3431)
 
 
@@ -92,7 +94,11 @@
 
 **FE**
 
-* [Task 2](https://github.com/zuri-training/Col_Films_Team_111/issues/16)
+* [Task 1](https://github.com/zuri-training/Col_Films_Team_111/issues/16)
+
+* [Task 2](https://github.com/zuri-training/Col_Films_Team_111/issues/21)
+
+
 
 > ### Victor Chinedu
 
@@ -122,6 +128,10 @@
 
 **Presentation**
 * [Task 5](https://drive.google.com/file/d/173JKpPjeKU_cWD7dxtis14xX9LOUjsno/view?usp=sharing)
+
+**Product Design**
+* [Task 6](https://github.com/proj-team-111/col_films/issues/47)
+
 
 > ### Amarachi Ndukwe
 
